@@ -1,0 +1,5 @@
+print("Вхідні дані:")
+with open(r"C:\Users\nikit\OneDrive\Desktop\Lab 8\input.txt", "r", encoding="utf-8") as file:
+    lines = file.read()
+print("Вихідні дані:")
+print(lines)
